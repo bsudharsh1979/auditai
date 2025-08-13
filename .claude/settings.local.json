@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(python -m pip install:*)",
+      "Bash(where python)",
+      "Bash(streamlit run:*)",
+      "Bash(py -m pip install:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
